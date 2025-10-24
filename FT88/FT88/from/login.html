@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FT88 - Đăng Nhập</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <div class="form-container">
+            <div id="login-form">
+                <h2>Đăng Nhập FT88</h2>
+                <form id="loginForm">
+                    <div class="form-group">
+                        <label for="login-username">Tên đăng nhập</label>
+                        <input type="text" id="login-username" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="login-password">Mật khẩu</label>
+                        <input type="password" id="login-password" required>
+                    </div>
+                    <button type="submit" class="action-btn">Đăng Nhập</button>
+                </form>
+                <div class="toggle-form">
+                    Chưa có tài khoản? <a href="register.html">Đăng ký ngay</a>
+                </div>
+                <div class="back-home">
+                    <a href="index.html">← Quay lại trang chủ</a>
+                </div>
+                <div id="login-message" class="message"></div>
+            </div>
+        </div>
+    </div>
+
+    <script src="auth.js"></script>
+</body>
+</html>

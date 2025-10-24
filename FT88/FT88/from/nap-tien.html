@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FT88 - Nạp Tiền</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="user-section">
+        <div class="user-info" id="userInfo">Xin chào, Người chơi!</div>
+        <div class="wallet" id="wallet">Ví: 10.000đ</div>
+        <button class="logout-btn" onclick="goHome()">Trang Chủ</button>
+    </div>
+    
+    <div class="container">
+        <h2>NẠP TIỀN</h2>
+        
+        <div class="amount-options">
+            <div class="amount-option" data-amount="10000">10.000đ</div>
+            <div class="amount-option" data-amount="20000">20.000đ</div>
+            <div class="amount-option" data-amount="50000">50.000đ</div>
+            <div class="amount-option" data-amount="100000">100.000đ</div>
+        </div>
+        
+        <div class="account-info">
+            <p>Chuyển khoản đến số tài khoản:</p>
+            <div class="account-number">1056592023</div>
+            <p>Ngân hàng: FT88 Bank</p>
+        </div>
+        
+        <div class="bet-amount">
+            <input type="number" id="nap-tien-amount" placeholder="Số tiền nạp" min="10000" value="10000">
+        </div>
+        
+        <button class="action-btn" onclick="napTien()">Xác Nhận Nạp Tiền</button>
+        
+        <div class="result" id="nap-tien-result"></div>
+    </div>
+
+    <script src="auth.js"></script>
+    <script src="nap-tien.js"></script>
+</body>
+</html>

@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FT88 - Bầu Cua</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="user-section">
+        <div class="user-info" id="userInfo">Xin chào, Người chơi!</div>
+        <div class="wallet" id="wallet">Ví: 10.000đ</div>
+        <button class="logout-btn" onclick="goHome()">Trang Chủ</button>
+    </div>
+    
+    <div class="container">
+        <h2>BẦU CUA</h2>
+        
+        <div class="dice-container" id="bau-cua-dice">
+            <div class="dice">?</div>
+            <div class="dice">?</div>
+            <div class="dice">?</div>
+        </div>
+        
+        <div class="bau-cua-grid">
+            <div class="bau-cua-item" data-item="bau">
+                <div class="bau-cua-icon">🏺</div>
+                <div>Bầu</div>
+            </div>
+            <div class="bau-cua-item" data-item="cua">
+                <div class="bau-cua-icon">🦀</div>
+                <div>Cua</div>
+            </div>
+            <div class="bau-cua-item" data-item="tom">
+                <div class="bau-cua-icon">🦐</div>
+                <div>Tôm</div>
+            </div>
+            <div class="bau-cua-item" data-item="ca">
+                <div class="bau-cua-icon">🐟</div>
+                <div>Cá</div>
+            </div>
+            <div class="bau-cua-item" data-item="nai">
+                <div class="bau-cua-icon">🦌</div>
+                <div>Nai</div>
+            </div>
+            <div class="bau-cua-item" data-item="ga">
+                <div class="bau-cua-icon">🐓</div>
+                <div>Gà</div>
+            </div>
+        </div>
+        
+        <div class="bet-amount">
+            <input type="number" id="bau-cua-bet-amount" placeholder="Số tiền cược" min="1000" value="1000">
+        </div>
+        
+        <button class="action-btn" onclick="rollBauCua()">Lắc Xúc Xắc</button>
+        
+        <div class="result" id="bau-cua-result"></div>
+    </div>
+
+    <script src="auth.js"></script>
+    <script src="bau-cua.js"></script>
+</body>
+</html>

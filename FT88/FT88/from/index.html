@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FT88 - Trang Chủ</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="user-section" id="userSection">
+        <div class="user-info" id="userInfo">Xin chào, Người chơi!</div>
+        <button class="logout-btn" onclick="logout()">Đăng Xuất</button>
+    </div>
+    
+    <div class="container">
+        <header>
+            <h1>FT88</h1>
+            <p class="subtitle">Game Đổi Thưởng Hấp Dẫn</p>
+            <div class="wallet" id="wallet">Ví: 10.000đ</div>
+        </header>
+        
+        <div class="game-selection">
+            <button class="game-btn" onclick="openGame('tai-xiu')">TÀI XỈU</button>
+            <button class="game-btn" onclick="openGame('bau-cua')">BẦU CUA</button>
+            <button class="game-btn" onclick="openGame('nap-tien')">NẠP TIỀN</button>
+        </div>
+        
+        <footer>
+            <p>FT88 - Trò chơi chỉ dành cho mục đích giải trí. Chúc bạn may mắn!</p>
+        </footer>
+    </div>
+
+    <script src="auth.js"></script>
+    <script src="main.js"></script>
+</body>
+</html>
